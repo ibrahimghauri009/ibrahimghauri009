@@ -28,6 +28,11 @@ FastAPI · PostgreSQL · Docker · 127 pytest tests
 Near-real-time ETL that joins a live sales stream with master data (MESHJOIN, with load shedding) and
 loads a MySQL star schema; 20 OLAP queries on top. Python threads · MySQL
 
+**[LIFELINE: algorithmic relief-command engine](https://github.com/ibrahimghauri009/lifeline-relief-engine)** (team of 3)
+Plans disaster relief day by day by solving 9 decision problems (knapsack, shortest paths, KMP, Huffman,
+MST, Held-Karp, DPLL, Karatsuba), each benchmarked against a baseline; growth rates predicted before
+measuring. I owned the scheduling, queue and string modules and the 218-test suite. Python · pytest
+
 ### Also
 
 - [numpy-canny-inspection](https://github.com/ibrahimghauri009/numpy-canny-inspection): convolution, filtering and a 4-stage Canny edge detector written from scratch in NumPy, applied to PCB flaws and concrete cracks
